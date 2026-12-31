@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Visual — Социальная сеть</title>
+    <link rel="icon" href="data:image/webp;base64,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"><script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+    <header>
+        <div class="logo"><img alt="" src="data:image/webp;base64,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">Visual</div>
+        <div class="header-right">
+            <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" title="Сменить тему">☾</button>
+            <div class="user-badge" id="headerUserBadge" onclick="switchScreen('profile')" style="display:none;">
+                <span id="headerUserName">Пользователь</span>
+                <img id="headerUserAvatar" src="" alt="Avatar">
+            </div>
+        </div>
+    </header>
+
+    <div id="screen-auth" class="screen active">
+        <div class="auth-card">
+            <img class="mark" alt="" src="data:image/webp;base64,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"><h2>С возвращением<span>.</span></h2>
+            <input type="text" id="authLogin" placeholder="Логин" maxlength="20" autocomplete="username" autocapitalize="off">
+            <input type="password" id="authPassword" placeholder="Пароль" maxlength="60" autocomplete="current-password"
+                   onkeypress="if(event.key==='Enter'){event.preventDefault();doLogin();}">
+            <button onclick="doLogin()" id="loginBtn">Войти</button>
+            <button class="btn-secondary" onclick="switchScreen('register')">Создать аккаунт</button>
+            <button class="btn-secondary" onclick="clearLocalData()" style="font-size:12px;background:none;color:var(--muted)">Очистить локальные данные</button>
+            <p class="auth-error" role="status" id="authError"></p>
+        </div>
+    </div>
+
+    <div id="screen-register" class="screen">
+        <div class="auth-card">
+            <h2>Регистрация</h2>
+            <input type="text" id="regLogin" placeholder="Логин (3–20 символов)" maxlength="20" autocomplete="username" autocapitalize="off">
+            <input type="text" id="regName" placeholder="Имя (необязательно)" maxlength="30">
+            <input type="password" id="regPassword" placeholder="Пароль (мин. 6)" maxlength="60" autocomplete="new-password">
+            <input type="password" id="regPassword2" placeholder="Повтор пароля" maxlength="60" autocomplete="new-password"
+                   onkeypress="if(event.key==='Enter'){event.preventDefault();doRegister();}">
+            <button onclick="doRegister()" id="regBtn">Создать аккаунт</button>
+            <button class="btn-secondary" onclick="switchScreen('auth')">Назад</button>
+            <p class="auth-error" role="status" id="regError"></p>
+        </div>
+    </div>
+
+    <div id="screen-feed" class="screen">
+        <h2>Лента<span>.</span></h2><div class="feed-form">
+            <textarea id="postText" placeholder="Что у вас нового?" maxlength="2000"></textarea>
+            <div id="postImagePreviewWrap" style="display:none; margin-top:10px; position:relative;">
+                <img id="postImagePreview" style="max-width:100%; max-height:220px; border-radius:12px; display:block; margin:0 auto; border:1px solid var(--border);">
+                <button type="button" onclick="clearPostImage()" style="position:absolute; top:6px; right:6px; background:rgba(0,0,0,.65); color:#fff; border:none; border-radius:50%; width:28px; height:28px; padding:0; font-size:14px; cursor:pointer; box-shadow:none;">✕</button>
+            </div>
+            <div class="form-actions">
+                <div style="display:flex; align-items:center; gap:10px;">
+                    <button type="button" class="btn-secondary" onclick="document.getElementById('postImageInput').click()" style="padding:8px 12px; font-size:13px;">＋ Фото</button>
+                    <input type="file" id="postImageInput" accept="image/*" style="display:none" onchange="handlePostImageSelect(event)">
+                    <span id="postCounter" class="post-counter">0 / 2000</span>
+                </div>
+                <button id="postSubmitBtn" onclick="addPost()">Опубликовать</button>
+            </div>
+        </div>
+        <div id="postsContainer">Загрузка…</div>
+    </div>
+
+    <div id="screen-people" class="screen">
+        <h2>Люди<span>.</span></h2><div class="people-search">
+            <input type="text" id="peopleSearchInput" placeholder="Поиск по логину или имени..."
+                   maxlength="30" oninput="renderPeopleList()">
+        </div>
+        <div id="peopleContainer">Загрузка списка людей...</div>
+    </div>
+
+    <div id="screen-chats" class="screen">
+        <div id="chatsListView">
+            <div class="chats-list-header">
+                <h2>Чаты</h2>
+            </div>
+            <div id="chatsList">Загрузка чатов...</div>
+        </div>
+
+        <div id="chatRoomView" style="display:none;">
+            <div class="chat-room-topbar">
+                <button class="chat-back-btn" onclick="closeChatRoom()">←</button>
+                <img id="chatRoomAvatar" class="chat-room-avatar" src="" alt="" onclick="openChatPartnerProfile()" style="cursor:pointer;">
+                <div class="chat-room-name-block" onclick="openChatPartnerProfile()" style="cursor:pointer;">
+                    <div id="chatRoomName" class="chat-room-name">—</div>
+                    <div id="chatRoomLogin" class="chat-room-login"></div>
+                </div>
+            </div>
+            <div class="chat-layout">
+                <div id="chatMessagesContainer" class="chat-messages"></div>
+                <div id="chatImagePreviewWrap" style="display:none; padding:8px 12px; background:var(--bg-elevated); border-top:1px solid var(--border); position:relative;">
+                    <img id="chatImagePreview" style="max-height:120px; max-width:100%; border-radius:10px; display:block; margin:0 auto;">
+                    <button type="button" onclick="clearChatImage()" style="position:absolute; top:4px; right:8px; background:rgba(0,0,0,.65); color:#fff; border:none; border-radius:50%; width:26px; height:26px; padding:0; font-size:13px; cursor:pointer; box-shadow:none;">✕</button>
+                </div>
+                <div class="chat-footer">
+                    <button type="button" onclick="document.getElementById('chatImageInput').click()" id="chatImageBtn" style="background:var(--bg-elevated); color:var(--text-primary); border:1px solid var(--border);">＋</button>
+                    <input type="file" id="chatImageInput" accept="image/*" style="display:none" onchange="handleChatImageSelect(event)">
+                    <input type="text" id="chatMessageInput" placeholder="Напишите сообщение..." maxlength="1000"
+                           onkeypress="if(event.key==='Enter'){event.preventDefault();sendDirectMessage();}">
+                    <button onclick="sendDirectMessage()" id="chatSendBtn">➤</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="screen-profile" class="screen">
+        <div class="profile-card">
+            <div class="avatar-wrapper" onclick="document.getElementById('avatarFileInput').click()">
+                <img id="profileAvatarImg" src="" alt="Аватар">
+                <div class="avatar-overlay">Сменить</div>
+            </div>
+            <input type="file" id="avatarFileInput" accept="image/*" style="display:none" onchange="handleAvatarUpload(event)">
+
+            <input type="text" id="profileNameInput" class="profile-input" placeholder="Ваше имя" maxlength="30">
+            <textarea id="profileBioInput" class="profile-bio-input" placeholder="О себе (до 200 символов)" maxlength="200"></textarea>
+
+            <p class="profile-login">Логин: <span id="profileLoginValue">—</span></p>
+            <p class="profile-login">В Visual с: <span id="profileCreatedAt">—</span></p>
+
+            <div class="profile-stats">
+                <div class="stat-item">
+                    <span class="stat-num" id="myPostsCount">0</span>
+                    <span class="stat-label">Постов</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num" id="myLikesCount">0</span>
+                    <span class="stat-label">Лайков</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num" id="myFollowingCount">0</span>
+                    <span class="stat-label">Подписок</span>
+                </div>
+            </div>
+
+            <div class="profile-buttons">
+                <button onclick="saveProfile()" id="saveProfileBtn">Сохранить профиль</button>
+                <button class="btn-secondary" onclick="resetAvatar()">Сбросить аватар</button>
+                <button class="btn-secondary logout-btn" onclick="logout()">Выйти</button>
+            </div>
+        </div>
+
+        <h4 class="user-posts-title">Мои посты</h4>
+        <div id="myPostsContainer"></div>
+    </div>
+
+    <div id="screen-user" class="screen">
+        <div class="profile-card">
+            <img id="userProfileAvatar" class="user-profile-avatar" src="" alt="Аватар">
+            <h3 class="user-profile-name">
+                <span id="userProfileName">—</span>
+                <span id="userProfileBadge"></span>
+            </h3>
+            <p class="profile-login">Логин: <span id="userProfileLogin">—</span></p>
+            <p class="profile-login">В Visual с: <span id="userProfileCreatedAt">—</span></p>
+            <p id="userProfileBio" class="user-profile-bio"></p>
+
+            <div class="profile-stats">
+                <div class="stat-item">
+                    <span class="stat-num" id="userPostsCount">0</span>
+                    <span class="stat-label">Постов</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num" id="userLikesCount">0</span>
+                    <span class="stat-label">Лайков</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num" id="userFollowingCount">0</span>
+                    <span class="stat-label">Подписок</span>
+                </div>
+            </div>
+
+            <div class="profile-buttons">
+                <button id="userFollowBtn" onclick="toggleFollowViewedUser()">Подписаться</button>
+                <button onclick="openChatWithViewedUser()">Написать сообщение</button>
+                <button class="btn-secondary" onclick="switchScreen('feed')">← Назад в ленту</button>
+            </div>
+        </div>
+
+        <h4 class="user-posts-title">Посты пользователя</h4>
+        <div id="userPostsContainer"></div>
+    </div>
+
+    <dialog id="viewer" onclick="this.close()"><img alt="Фото"></dialog>
+<div id="notice" role="status" hidden></div>
+<nav id="mainNav" style="display:none;">
+        <div class="nav-item active" id="nav-feed" onclick="switchScreen('feed')">
+            <span class="nav-icon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z M8 9h8 M8 14h5"/></svg></span><span>Лента</span>
+        </div>
+        <div class="nav-item" id="nav-people" onclick="switchScreen('people')">
+            <span class="nav-icon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 1 0-8 4 4 0 1 1 0 8 M2 21q0-6 7-6t7 6 M16 5q6 3 0 6 M18 15q4 1 4 6"/></svg></span><span>Люди</span>
+        </div>
+        <div class="nav-item" id="nav-chats" onclick="switchScreen('chats')">
+            <span class="nav-icon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v13H10l-6 4z M8 9h8 M8 13h5"/></svg></span><span>Чаты</span>
+        </div>
+        <div class="nav-item" id="nav-profile" onclick="switchScreen('profile')">
+            <span class="nav-icon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12a4 4 0 1 1 0-8 4 4 0 1 1 0 8 M4 21q0-6 8-6t8 6"/></svg></span><span>Профиль</span>
+        </div>
+    </nav>
+
+<style>
+*{box-sizing:border-box}
+body{--paper:#fff;--bg:#f4f6fa;--ink:#10192c;--muted:#56637a;--line:#e1e6ef;--red:#ed504e;--accent:#bb302f;--bg-elevated:var(--bg);--text-primary:var(--ink);--border:var(--line);margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif;overflow-wrap:anywhere}
+body.dark{color-scheme:dark;--paper:#162137;--bg:#0c1424;--ink:#f6f7fb;--muted:#b1bed4;--line:#2c3953;--accent:#ff8583}
+header,nav,.logo,.header-right,.user-badge,.row,.form-actions,.chat-footer,.chat-room-topbar,.profile-stats,.actions,.form-actions>div{display:flex;align-items:center;gap:12px}
+header,nav{position:sticky;top:0;justify-content:space-between;background:var(--paper);height:68px;z-index:3;padding:0 max(4%,(100% - 1040px)/2);border-bottom:1px solid var(--line)}
+.logo{font-size:22px;font-weight:850;letter-spacing:-1px;gap:4px}
+.logo img,.avatar,.chat-room-avatar,#headerUserAvatar{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:none}
+#headerUserName{max-width:35vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.screen{display:none;margin:auto;max-width:660px;padding:22px 16px calc(105px + env(safe-area-inset-bottom))}
+.screen.active{display:block}
+#screen-auth.active,#screen-register.active{max-width:none;min-height:calc(100dvh - 68px);display:grid;place-items:center;padding:32px 16px;background:radial-gradient(circle at 75% 72%,#ee514d16,transparent 28%),radial-gradient(circle at 24% 25%,#6782bc21,transparent 33%)}
+.auth-card,.feed-form,.profile-card,article,.card,#chatRoomView{background:var(--paper);border:1px solid var(--line);border-radius:23px;padding:21px;margin-bottom:15px;box-shadow:0 6px 22px #10192c05}
+.auth-card{width:min(416px,100%);padding:32px;text-align:center;box-shadow:0 18px 55px #10192c0c}
+.mark{width:112px;border-radius:30px}
+h2{font-size:clamp(25px,5vw,31px);letter-spacing:-1.3px;margin:0 0 20px;line-height:1.2}
+h2 span,.liked{color:var(--red)}
+input,textarea,button{font:inherit;color:inherit;border:1px solid var(--line);padding:12px 14px;border-radius:14px;background:var(--bg);width:100%;min-width:0}
+textarea{resize:vertical;min-height:92px}
+::placeholder{color:var(--muted)}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+button,.nav-item,[onclick],.click{cursor:pointer}
+button{background:var(--ink);color:var(--paper);border:0;font-size:14px;font-weight:650;width:auto;transition:opacity .15s}
+button:hover,.click:hover{opacity:.78}
+button:disabled{opacity:.55;cursor:wait}
+.btn-secondary,.theme-toggle,.chat-back-btn,.actions button{background:var(--bg);color:var(--ink)}
+.theme-toggle{font-size:24px;padding:0;width:42px;height:42px;border-radius:50%}
+.auth-card input,.auth-card button,.profile-buttons button,.profile-card input,.people-search{width:100%;margin-bottom:11px}
+.auth-card button{padding:14px}
+.auth-card button:last-of-type{margin:0;padding:9px}
+.auth-error,.logout-btn,.actions .liked,.actions .remove{color:var(--accent)}
+.auth-error:empty{display:none}
+nav{position:fixed;inset:auto 0 0;justify-content:center;border-top:1px solid var(--line);padding:0 8px env(safe-area-inset-bottom);height:calc(74px + env(safe-area-inset-bottom))}
+.nav-item{flex:1;max-width:152px;text-align:center;position:relative;font-size:12px;font-weight:600;color:var(--muted)}
+.nav-icon{display:block;line-height:1}
+.nav-item.active{color:var(--ink)}
+.nav-item.active:before{content:'';position:absolute;top:-11px;width:34px;height:4px;left:calc(50% - 17px);background:var(--red);border-radius:4px}
+.nav-badge,.unread{background:var(--accent);color:var(--paper);padding:2px 6px;border-radius:20px;font-size:12px}
+.nav-badge{position:absolute;top:-4px;left:55%}
+.form-actions,.actions{justify-content:space-between;margin-top:12px}
+small,.post-counter,.stat-label,.chat-room-login,.profile-login,.empty{color:var(--muted);font-size:13px}
+.empty{text-align:center;padding:28px 4px}
+.row>div,.chat-room-name-block,.row>.row{flex:1;min-width:0}
+.row button{flex:none}
+.photo{max-height:590px;width:100%;object-fit:contain;display:block;margin:12px auto;border-radius:15px;cursor:zoom-in}
+.copy,.user-profile-bio,.msg{white-space:pre-wrap}
+.copy{font-size:16px;margin:15px 0}
+.profile-card{text-align:center}
+.avatar-wrapper,.user-profile-avatar,#profileAvatarImg{width:100px;height:100px;border-radius:50%;object-fit:cover;position:relative;margin:0 auto 20px;overflow:hidden}
+.avatar-overlay{position:absolute;inset:auto 0 0;background:#10192cba;color:white;padding:5px;font-size:12px}
+.profile-stats{justify-content:space-around;margin:20px 0}
+.stat-num{font-size:22px;font-weight:700;display:block}
+#chatRoomView{padding:0;overflow:hidden}
+.chat-room-topbar,.chat-footer{padding:12px;gap:8px}
+.chat-messages{height:clamp(160px,calc(100dvh - 352px),650px);overflow:auto;background:var(--bg);padding:12px}
+.msg{width:fit-content;max-width:82%;background:var(--paper);border-radius:17px 17px 17px 3px;padding:10px 14px;margin:6px 0}
+.outgoing{margin-left:auto;background:var(--ink);color:var(--paper);border-radius:17px 17px 3px}
+.msg small{display:block;color:inherit;opacity:.8;text-align:right;font-size:11px}
+dialog{background:transparent;border:none;padding:0}
+dialog::backdrop{background:#050a16e6}
+dialog img{max-width:91vw;max-height:90dvh}
+#notice{position:fixed;z-index:6;bottom:95px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--paper);padding:14px 20px;width:max-content;max-width:90%;border-radius:15px}
+@media(max-width:480px){.auth-card{padding:24px 18px}.screen{padding:15px 10px 110px}.card,article,.feed-form{padding:14px}.form-actions,.row{gap:7px}.form-actions button,.card button{padding:11px 9px;font-size:13px}.post-counter{font-size:11px}.row small{display:block}.avatar{width:36px;height:36px}input,textarea{font-size:16px}}
+@media(max-width:370px){.post-counter{display:none}.chat-footer{padding:9px}.chat-footer input{padding:12px 8px}.chat-room-name-block{min-width:0}.card{flex-wrap:wrap}}
+</style>
+<script>
+
+    // ==================== SUPABASE INIT ====================
+    const SUPABASE_URL = 'https://thqgsxmthnwlugglshnw.supabase.co';
+    const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_7pg0X3ocwzAsoEaAtMKXHA_eX8v3BVG';
+    const $=id=>document.getElementById(id)
+let db, me, channel, timer, toast, epoch=0, revision=0, page='auth', partner, viewed
+let users=new Map(), posts=[], chats=[], likes=new Map(), seen={}, limit=25, depth=40
+let media={}, jobs={}, lastSnapshot='', lastDialog=''
+const get=k=>{try{return localStorage.getItem('itp_'+k)}catch{return null}}
+function put(k,v){try{localStorage.setItem('itp_'+k,v)}catch{}}
+function theme(v){
+ document.body.classList.toggle('dark',v==='dark')
+ $('themeToggle').textContent=v==='dark'?'☀':'☾'
+ put('theme',v)
+}
+function toggleTheme(){theme(document.body.classList.contains('dark')?'light':'dark')}
+function notice(msg){
+ $('notice').textContent=msg
+ $('notice').hidden=false
+ clearTimeout(toast)
+ toast=setTimeout(()=>$('notice').hidden=true,5500)
+}
+const projectHost=new URL(SUPABASE_URL).hostname
+const networkError=e=>/networkerror|failed to fetch|fetch failed|load failed|network request failed|network error|timeout|timed out/i.test(e?.message||'')
+async function visualFetch(input,options={}){
+ const method=(options.method||input?.method||'GET').toUpperCase()
+ try{return await fetch(input,options)}
+ catch(e){
+  if(method!=='GET'||!networkError(e)||options.signal?.aborted||navigator.onLine===false)throw e
+  await new Promise(resolve=>setTimeout(resolve,700))
+  return fetch(input,options)
+ }
+}
+function message(e){
+ if(networkError(e))return 'Нет ответа от '+projectHost+'. '+ 'Проверьте сеть и повторите попытку.'
+ if(/invalid api key/i.test(e.message||''))return 'Supabase отклонил ключ. Сверьте Project URL и Publishable key.'
+
+ return ({invalid_credentials:'Проверьте логин и пароль.',email_not_confirmed:'Для этого аккаунта требуется подтверждение. Обратитесь к администратору.',user_already_exists:'Этот логин уже занят.',23505:'Этот логин уже занят.',42501:'Проверьте права и политики RLS в Supabase.',over_email_send_rate_limit:'Слишком много писем. Повторите позже.'})[e.code]||e.message||'Ошибка подключения'
+}
+async function query(q){
+ const {data,error}=await q
+ if(error)throw error
+ return data
+}
+async function busy(btn,fn,err){
+ if(btn.disabled)return
+ const token=epoch
+ btn.disabled=true
+ if(err)err.textContent=''
+ try{await fn()}catch(e){if(token===epoch){if(err)err.textContent=message(e);else notice(message(e))}}
+ finally{btn.disabled=false}
+}
+function switchScreen(n){
+ if(!me && !['auth','register'].includes(n))return
+ if(n==='auth'||n==='register'){for(const k of ['authPassword','regPassword','regPassword2'])$(k).value=''}
+ if(partner){partner=null;clearChatImage();$('chatMessageInput').value='';$('chatMessagesContainer').replaceChildren()}
+ page=n
+ document.querySelectorAll('.screen,.nav-item').forEach(x=>x.classList.toggle('active',x.id==='screen-'+n||x.id==='nav-'+n))
+ $('chatsListView').style.display='block';$('chatRoomView').style.display='none'
+ if(me)render()
+ window.scrollTo(0,0)
+}
+const val=id=>$(id).value.trim()
+function checkDB(){if(!db)throw Error('Не удалось загрузить Supabase. Проверьте подключение и обновите страницу.')}
+function readLogin(field){
+ const login=val(field).toLowerCase()
+ if(!/^[a-z0-9_]{3,20}$/.test(login))throw Error('Логин должен содержать 3–20 латинских букв, цифр или знаков _.')
+ return login
+}
+// Внутренний идентификатор Auth совместим с исходной версией Visual.
+const loginToEmail=login=>login+'@example.com'
+function doLogin(){
+ return busy($('loginBtn'),async()=>{
+  checkDB()
+  const id=readLogin('authLogin'),password=$('authPassword').value
+  if(!id||!password)throw Error('Заполните оба поля.')
+  const {user}=await query(db.auth.signInWithPassword({email:loginToEmail(id),password}))
+  $('authPassword').value=''
+  await enter(user)
+ },$('authError'))
+}
+function doRegister(){
+ return busy($('regBtn'),async()=>{
+  checkDB()
+  const login=readLogin('regLogin'),name=val('regName')||login,password=$('regPassword').value
+  if(name.length<2)throw Error('Введите имя от 2 символов.')
+  if(password.length<6||password!==$('regPassword2').value)throw Error('Пароли должны совпадать и содержать минимум 6 символов.')
+  const {session}=await query(db.auth.signUp({email:loginToEmail(login),password,options:{data:{name,login,avatar_seed:login}}}))
+  $('regPassword').value=$('regPassword2').value=''
+  $('authLogin').value=login
+  if(session)await enter(session.user)
+  else{switchScreen('auth');$('authError').textContent='Нет активной сессии. Попробуйте войти. Администратору нужно проверить параметр Confirm Email в Supabase.'}
+ },$('regError'))
+}
+const fields='id,login,name,bio,created_at,custom_avatar,following,is_verified'
+async function enter(user){
+ if(me)return
+ const run=++epoch
+ try{
+  let profile=await query(db.from('profiles').select(fields).eq('id',user.id).maybeSingle())
+  if(run!==epoch)return
+  if(!profile){
+   let login=String(user.user_metadata?.login||user.email?.split('@')[0]||'').toLowerCase()
+   while(run===epoch){
+    if(!/^[a-z0-9_]{3,20}$/.test(login)){
+     login=prompt('Выберите свободный логин из 3–20 латинских букв, цифр или знаков _.')?.trim().toLowerCase()
+     if(!login)throw Error('Создание профиля отменено. Войдите снова.')
+     continue
+    }
+    const name=String(user.user_metadata?.name||'').trim().slice(0,30)
+    const result=await db.from('profiles').insert({id:user.id,login,name:name.length>=2?name:login,avatar_seed:login}).select(fields).single()
+    if(result.error?.code==='23505'){
+     profile=await query(db.from('profiles').select(fields).eq('id',user.id).maybeSingle())
+     if(profile)break
+     throw Error('Этот логин уже занят в профилях. Зарегистрируйтесь с другим логином.')
+    }
+    if(result.error)throw result.error
+    profile=result.data;break
+   }
+  }
+  if(run!==epoch)return
+  me=profile
+  try{seen=JSON.parse(get('read_'+me.id))||{}}catch{seen={}}
+  $('profileNameInput').value=me.name;$('profileBioInput').value=me.bio||''
+  await refresh(true)
+  if(run!==epoch)return
+  $('mainNav').style.display=$('headerUserBadge').style.display='flex'
+  switchScreen('feed')
+  channel=db.channel('itp-'+run)
+  for(const table of ['posts','profiles','itp_likes'])channel.on('postgres_changes',{event:'*',schema:'public',table},()=>{
+   if(run===epoch){clearTimeout(timer);timer=setTimeout(()=>refresh(),350)}
+  })
+  channel.subscribe()
+ }catch(e){if(run===epoch){me=null;switchScreen('auth');$('authError').textContent=message(e)}}
+}
+function reset(){
+ ++epoch;me=null;users.clear();posts=[];chats=[];likes.clear();seen={};viewed=null
+ if(channel)db.removeChannel(channel)
+ channel=null;clearTimeout(timer);lastSnapshot=lastDialog='';media={};jobs={};limit=25
+ $('viewer').close();$('viewer').querySelector('img').removeAttribute('src')
+ for(const id of ['postsContainer','myPostsContainer','userPostsContainer','peopleContainer','chatsList','chatMessagesContainer','headerUserName','userProfileName','userProfileBio'])$(id).replaceChildren()
+ document.querySelectorAll('input,textarea').forEach(x=>x.value='')
+ document.querySelectorAll('.screen img:not(.mark),#headerUserAvatar').forEach(x=>x.removeAttribute('src'))
+ clearPostImage();clearChatImage();updatePostCounter()
+ $('headerUserBadge').style.display=$('mainNav').style.display='none'
+ switchScreen('auth')
+}
+async function logout(){
+ reset()
+ try{await query(db.auth.signOut({scope:'local'}))}catch(e){notice(message(e))}
+}
+async function clearLocalData(){
+ if(!confirm('Выйти и удалить настройки Visual на этом устройстве?'))return
+ if(db)await logout()
+ try{Object.keys(localStorage).filter(k=>k.startsWith('itp_')).forEach(k=>localStorage.removeItem(k))}catch{}
+ theme('light')
+}
+async function all(make){
+ let list=[]
+ for(;;){
+  const result=await make().range(list.length,list.length+199)
+  if(result.error)throw result.error
+  const batch=result.data
+  list.push(...batch)
+  if(batch.length<200)return list
+ }
+}
+let loading=false,again=false
+async function refresh(initial=false){
+ if(!me)return
+ if(loading&&!initial){again=true;return}
+ const run=epoch,seq=++revision
+ loading=true
+ try{
+  const [people,feed,inbox,reactions]=await Promise.all([
+   all(()=>db.from('profiles').select(fields).order('id')),
+   all(()=>db.from('posts').select('id,author_id,content,created_at,likes').eq('is_chat',false).is('chat_to',null).order('id',{ascending:false})),
+   all(()=>db.from('posts').select('id,author_id,chat_to,content,created_at').eq('is_chat',true).or('author_id.eq.'+me.id+',chat_to.eq.'+me.id).order('id',{ascending:false})),
+   all(()=>db.from('itp_likes').select('post_id,user_id').order('post_id').order('user_id'))
+  ])
+  if(run!==epoch||seq!==revision)return
+  const snapshot=JSON.stringify([people,feed,inbox,reactions])
+  if(snapshot===lastSnapshot)return
+  users=new Map(people.map(u=>[u.id,{...u,following:Array.isArray(u.following)?u.following:[]}]))
+  if(!users.has(me.id))throw Error('Профиль недоступен. Проверьте политики RLS.')
+  me=users.get(me.id);posts=feed;chats=inbox;likes=new Map()
+  for(const l of reactions){
+   if(!likes.has(l.post_id))likes.set(l.post_id,new Set())
+   likes.get(l.post_id).add(l.user_id)
+  }
+  lastSnapshot=snapshot;render()
+ }catch(e){if(initial)throw e;if(run===epoch)notice(message(e))}
+ finally{if(seq===revision){loading=false;if(again){again=false;void refresh()}}}
+}
+function el(tag,cls='',text='',click){
+ const node=document.createElement(tag);node.className=cls;node.textContent=text
+ if(click){node.onclick=click;if(tag!=='button')interactive(node)}
+ return node
+}
+function interactive(node){
+ node.classList.add('click');node.tabIndex=0;node.setAttribute('role','button')
+ node.onkeydown=e=>{if(e.target===node&&['Enter',' '].includes(e.key)){e.preventDefault();node.click()}}
+}
+function date(s){return s?new Date(s).toLocaleString('ru',{dateStyle:'short',timeStyle:'short'}):''}
+const valid=src=>typeof src==='string'&&/^data:image\/(jpeg|png|webp|gif);base64,[A-Za-z0-9+/]+=*$/.test(src)
+function avatar(u){
+ if(valid(u?.custom_avatar))return u.custom_avatar
+ const name=u?.name?.trim()||u?.login||'?'
+ const code=name.toUpperCase().codePointAt(0)
+ const colors=['#203458','#99404b','#285868','#564787','#336652']
+ const color=colors[code%colors.length]
+ const svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">'+
+  '<circle cx="50" cy="50" r="50" fill="'+color+'"/>'+
+  '<text x="50" y="68" text-anchor="middle" fill="white" font-family="sans-serif" font-weight="600" font-size="52">&#'+code+';</text></svg>'
+ return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)
+}
+function username(u){return (u?.name||'Пользователь')+(['blue','white'].includes(u?.is_verified)?' ✓':'')}
+function person(u,sub,click){
+ const row=el('div','row','',click||(()=>openProfile(u.id)))
+ const img=el('img','avatar');img.src=avatar(u);img.alt=''
+ const info=el('div');info.append(el('strong','',username(u)),el('div','', ''))
+ info.lastChild.append(el('small','',sub||'@'+u.login))
+ row.append(img,info);return row
+}
+const total=p=>Number(p.likes||0)+(likes.get(p.id)?.size||0)
+function reaction(p,btn){
+ const liked=likes.get(p.id)?.has(me.id)
+ return busy(btn,async()=>{
+  const table=db.from('itp_likes')
+  await query(liked?table.delete().eq('user_id',me.id).eq('post_id',p.id):table.insert({user_id:me.id,post_id:p.id}))
+  await refresh()
+ })
+}
+function showPhoto(src){
+ $('viewer').querySelector('img').src=src;$('viewer').showModal()
+}
+async function photos(box,items){
+ const slots=new Map(items.map(p=>[String(p.id),box.querySelector('[data-photo="'+p.id+'"]')]))
+ if(!items.length)return
+ const run=epoch
+ try{
+  for(let i=0;i<items.length;i+=15){
+   if(run!==epoch||!slots.get(String(items[i].id))?.isConnected)return
+   const data=await query(db.from('posts').select('id,image_url').in('id',items.slice(i,i+15).map(p=>p.id)).not('image_url','is',null))
+   if(run!==epoch)return
+   for(const p of data){
+    const mount=slots.get(String(p.id))
+    if(!mount?.isConnected||!valid(p.image_url))continue
+    const img=el('img','photo','',()=>showPhoto(p.image_url))
+    img.alt='Фото';img.onload=()=>{if(box===$('chatMessagesContainer')&&box.dataset.bottom==='1')box.scrollTop=box.scrollHeight}
+    img.src=p.image_url;mount.append(img)
+   }
+  }
+ }catch(e){if(run===epoch)notice(message(e))}
+}
+function slot(p){const node=el('div');node.dataset.photo=p.id;return node}
+function timeline(box,list){
+ box.replaceChildren()
+ if(!list.length)box.append(el('p','empty','Публикаций пока нет.'))
+ const items=list.slice(0,limit)
+ for(const p of items){
+  const u=users.get(p.author_id),card=el('article')
+  if(u)card.append(person(u,'@'+u.login+' · '+date(p.created_at)))
+  if(p.content)card.append(el('div','copy',p.content))
+  card.append(slot(p))
+  const actions=el('div','actions'),liked=likes.get(p.id)?.has(me.id)
+  const btn=el('button',liked?'liked':'',(liked?'♥ ':'♡ ')+total(p),()=>reaction(p,btn))
+  btn.setAttribute('aria-label',liked?'Убрать лайк':'Поставить лайк')
+  actions.append(btn)
+  if(p.author_id===me.id)actions.append(el('button','remove','Удалить',e=>busy(e.currentTarget,async()=>{
+   if(!confirm('Удалить публикацию?'))return
+   await query(db.from('posts').delete().eq('id',p.id).select('id').single());await refresh()
+  })))
+  card.append(actions);box.append(card)
+ }
+ if(items.length<list.length)box.append(el('button','','Показать ещё',()=>{limit+=25;render()}))
+ photos(box,items)
+}
+function render(){
+ $('headerUserName').textContent=username(me);$('headerUserAvatar').src=avatar(me)
+ if(page==='feed')timeline($('postsContainer'),posts)
+ if(page==='people')renderPeopleList()
+ if(page==='profile'||page==='user'){
+  const mine=page==='profile',u=mine?me:users.get(viewed)
+  if(!u)return switchScreen('people')
+  const list=posts.filter(p=>p.author_id===u.id),prefix=mine?'my':'user'
+  $(prefix+'PostsCount').textContent=list.length
+  $(prefix+'LikesCount').textContent=list.reduce((s,p)=>s+total(p),0)
+  $(prefix+'FollowingCount').textContent=u.following.length
+  if(mine){
+   $('profileLoginValue').textContent='@'+u.login;$('profileCreatedAt').textContent=date(u.created_at)
+   if(!('avatar' in media))$('profileAvatarImg').src=avatar(u)
+  }else{
+   $('userProfileName').textContent=username(u);$('userProfileAvatar').src=avatar(u)
+   $('userProfileLogin').textContent='@'+u.login;$('userProfileCreatedAt').textContent=date(u.created_at)
+   $('userProfileBio').textContent=u.bio||'';$('userFollowBtn').textContent=followLabel(u.id)
+  }
+  timeline($(prefix+'PostsContainer'),list)
+ }
+ renderChats()
+}
+function openProfile(id){viewed=id;switchScreen(id===me.id?'profile':'user')}
+function followLabel(id){return me.following.includes(id)?'Отписаться':'Подписаться'}
+function follow(id,btn){
+ return busy(btn,async()=>{
+  const following=me.following.includes(id)?me.following.filter(x=>x!==id):[...me.following,id]
+  await query(db.from('profiles').update({following}).eq('id',me.id).select('id').single())
+  await refresh()
+ })
+}
+function toggleFollowViewedUser(){follow(viewed,$('userFollowBtn'))}
+function renderPeopleList(){
+ const q=val('peopleSearchInput').toLowerCase().replace(/^@/,'')
+ const box=$('peopleContainer');box.replaceChildren()
+ for(const u of users.values()){
+  if(u.id===me.id||!(u.login+' '+u.name).toLowerCase().includes(q))continue
+  const row=el('div','row card')
+  row.append(person(u),el('button','btn-secondary',followLabel(u.id),e=>follow(u.id,e.currentTarget)))
+  box.append(row)
+ }
+ if(!box.childElementCount)box.append(el('p','empty','Никого не нашли.'))
+}
+function openChatWithViewedUser(){openRoom(viewed)}
+function openChatPartnerProfile(){openProfile(partner)}
+function closeChatRoom(){switchScreen('chats')}
+function openRoom(id){
+ switchScreen('chats');partner=id;depth=40;lastDialog=''
+ $('chatsListView').style.display='none';$('chatRoomView').style.display='block';renderChats()
+}
+function renderChats(){
+ if(!me)return
+ const threads=new Map(),unread=new Map()
+ let count=0
+ for(const m of chats){
+  const id=m.author_id===me.id?m.chat_to:m.author_id
+  if(!threads.has(id))threads.set(id,[])
+  threads.get(id).push(m)
+  if(m.author_id!==me.id&&m.id>(seen[id]||0)&&!(partner===id&&!document.hidden)){
+   unread.set(id,(unread.get(id)||0)+1);count++
+  }
+ }
+ const nav=$('nav-chats')
+ nav.querySelector('.nav-badge')?.remove()
+ if(count)nav.append(el('span','nav-badge',String(count)))
+ if(page!=='chats')return
+ if(!partner){
+  const box=$('chatsList');box.replaceChildren()
+  for(const [id,[m]] of threads){
+   const u=users.get(id);if(!u)continue
+   const row=person(u,(m.author_id===me.id?'Вы · ':'')+(m.content||'Фото').slice(0,55),()=>openRoom(id))
+   row.classList.add('card')
+   row.append(el('small','',date(m.created_at)))
+   if(unread.has(id))row.append(el('span','unread',unread.get(id)))
+   box.append(row)
+  }
+  if(!box.childElementCount)box.append(el('p','empty','Откройте профиль в разделе «Люди», чтобы начать чат.'))
+  return
+ }
+ const u=users.get(partner)
+ if(!u)return closeChatRoom()
+ $('chatRoomAvatar').src=avatar(u);$('chatRoomName').textContent=username(u);$('chatRoomLogin').textContent='@'+u.login
+ const list=threads.get(partner)||[]
+ if(list.length&&!document.hidden){seen[partner]=list[0].id;put('read_'+me.id,JSON.stringify(seen))}
+ const key=[partner,list[0]?.id,list.length,depth].join('/')
+ if(key===lastDialog)return
+ const box=$('chatMessagesContainer'),bottom=!lastDialog||box.scrollHeight-box.scrollTop-box.clientHeight<60
+ lastDialog=key
+ const prev=box.scrollTop
+ box.replaceChildren()
+ if(!list.length)box.append(el('p','empty','Напишите первое сообщение.'))
+ if(list.length>depth)box.append(el('button','','Показать предыдущие',()=>{depth+=40;renderChats()}))
+ const items=list.slice(0,depth).reverse()
+ for(const m of items){
+  const row=el('div','msg '+(m.author_id===me.id?'outgoing':''),m.content)
+  row.append(slot(m),el('small','',date(m.created_at)));box.append(row)
+ }
+ box.scrollTop=bottom?box.scrollHeight:prev
+ box.dataset.bottom=bottom?'1':'0'
+ box.onscroll=()=>box.dataset.bottom=box.scrollHeight-box.scrollTop-box.clientHeight<60?'1':'0'
+ photos(box,items)
+}
+function updatePostCounter(){$('postCounter').textContent=$('postText').value.length+' / 2000'}
+function clearImage(k){
+ delete jobs[k];delete media[k];$(k+'ImagePreviewWrap').style.display='none';$(k+'ImagePreview').removeAttribute('src');$(k+'ImageInput').value=''
+}
+function clearChatImage(){clearImage('chat')}
+function clearPostImage(){clearImage('post')}
+function resetAvatar(){delete jobs.avatar;media.avatar=null;$('profileAvatarImg').src=avatar({...me,custom_avatar:null})}
+async function choose(k,event){
+ const file=event.target.files[0];event.target.value=''
+ if(!file)return
+ const token=jobs[k]=Symbol()
+ try{
+  if(!/^image\/(png|jpeg|webp|gif|avif)$/i.test(file.type)||file.size>8388608)throw Error('Выберите PNG, JPEG, GIF, AVIF или WebP до 8 МБ.')
+  const img=await createImageBitmap(file)
+  const scale=Math.min(1,(k==='avatar'?320:1280)/Math.max(img.width,img.height))
+  const c=document.createElement('canvas');c.width=Math.max(1,Math.round(img.width*scale));c.height=Math.max(1,Math.round(img.height*scale))
+  const ctx=c.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(img,0,0,c.width,c.height);img.close()
+  if(jobs[k]!==token)return
+  const src=c.toDataURL('image/jpeg',.8)
+  if(src.length>(k==='avatar'?250000:2000000))throw Error('Изображение слишком большое.')
+  media[k]=src
+  if(k==='avatar')$('profileAvatarImg').src=src
+  else{$(k+'ImagePreview').src=src;$(k+'ImagePreviewWrap').style.display='block'}
+ }catch(e){if(jobs[k]===token)notice(message(e))}
+ finally{if(jobs[k]===token)delete jobs[k]}
+}
+function handlePostImageSelect(e){choose('post',e)}
+function handleChatImageSelect(e){choose('chat',e)}
+function handleAvatarUpload(e){choose('avatar',e)}
+function saveProfile(){
+ busy($('saveProfileBtn'),async()=>{
+  if(jobs.avatar)throw Error('Подождите загрузки фото.')
+  const name=val('profileNameInput'),bio=val('profileBioInput'),run=epoch
+  if(name.length<2)throw Error('Введите имя от 2 символов.')
+  const changes={name,bio}
+  if('avatar' in media)changes.custom_avatar=media.avatar
+  await query(db.from('profiles').update(changes).eq('id',me.id).select('id').single())
+  if(run!==epoch)return
+  if(changes.custom_avatar===media.avatar)delete media.avatar
+  await refresh();notice('Профиль сохранён')
+ })
+}
+function addPost(){send(false)}
+function sendDirectMessage(){send(true)}
+function send(chat){
+ const k=chat?'chat':'post',input=$(chat?'chatMessageInput':'postText'),to=chat?partner:null,run=epoch
+ busy($(chat?'chatSendBtn':'postSubmitBtn'),async()=>{
+  if(jobs[k])throw Error('Подождите загрузки фото.')
+  const content=input.value.trim(),image_url=media[k]||null
+  if(!content&&!image_url)throw Error('Добавьте текст или фото.')
+  if(chat&&!to)return
+  await query(db.from('posts').insert({author_id:me.id,chat_to:to,is_chat:chat,content,image_url}))
+  if(run!==epoch)return
+  if(!chat||partner===to){
+   if(input.value.trim()===content)input.value=''
+   if(media[k]===image_url)clearImage(k)
+   if(chat)lastDialog=''
+   updatePostCounter()
+  }
+  await refresh()
+ })
+}
+document.addEventListener('DOMContentLoaded',async()=>{
+ try{localStorage.removeItem('itp_session')}catch{}
+ $('authLogin').onkeydown=e=>{if(e.key==='Enter')$('authPassword').focus()}
+ theme(get('theme')||'light')
+ document.querySelectorAll('.nav-item,.user-badge,.avatar-wrapper,.chat-room-name-block').forEach(interactive)
+ document.querySelectorAll('[placeholder]').forEach(x=>x.setAttribute('aria-label',x.placeholder))
+ $('postText').oninput=updatePostCounter
+ $('chatSendBtn').ariaLabel='Отправить';$('chatImageBtn').ariaLabel='Добавить фото'
+ try{
+  if(!window.supabase)checkDB()
+  db=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY,{global:{fetch:visualFetch}})
+  db.auth.onAuthStateChange((event,session)=>{
+   if(event==='SIGNED_OUT'||(me&&session&&session.user.id!==me.id))reset()
+  })
+  const {session}=await query(db.auth.getSession())
+  if(session)await enter(session.user)
+  setInterval(()=>{if(!document.hidden)refresh()},60000)
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden&&me){renderChats();refresh()}})
+ }catch(e){$('authError').textContent=message(e)}
+})
+
+</script></body></html>
